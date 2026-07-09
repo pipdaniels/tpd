@@ -1,0 +1,23 @@
+// Design tokens (based on Material 3 palette from provided Figma)
+$color-primary: #6750a4;
+$color-on-primary: #ffffff;
+$color-secondary: #625b71;
+$color-surface: #f5f5f7;
+$color-on-surface: #1c1b1f;
+$color-error: #b3261e;
+
+$space-1: 4px;
+$space-2: 8px;
+$space-3: 16px;
+$space-4: 24px;
+
+$radius-sm: 4px;
+$radius-md: 8px;
+
+// Utility mixin for tokens
+@mixin token-button($bg: $color-primary, $fg: $color-on-primary) {
+  background-color: $bg;
+  color: $fg;
+  border-radius: $radius-md;
+  padding: $space-2 $space-3;
+}

@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.base.json",
+  "files": [],
+  "include": ["src/**/*.ts", "libs/**/*.ts"],
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "ignoreDeprecations": "6.0"
+  },
+  
+}

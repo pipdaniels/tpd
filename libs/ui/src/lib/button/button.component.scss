@@ -1,0 +1,8 @@
+@import 'tokens/_tokens';
+
+.tpd-btn {
+  @include token-button();
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
